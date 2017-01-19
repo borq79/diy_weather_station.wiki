@@ -12,11 +12,11 @@ The DIY Weather Station is a standard introductory project, but it provides a go
 
 ### The Weather Station
 
-[[https://github.com/borq79/diy_weather_station/raw/master/materials/images/weatherstationfar.jpg]]
-[[https://github.com/borq79/diy_weather_station/raw/master/materials/images/weatherstationclose.jpg]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherstationfar.jpg]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherstationclose.jpg]]
 
 ### Integration with Blynk.cc and ThingSpeak
-[[https://github.com/borq79/diy_weather_station/raw/master/materials/images/blynk_app_screenshot.png]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/blynk_app_screenshot.png]]
 
 ## Goals of Sessions
 * Learn how to program the NodeMCU
