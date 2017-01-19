@@ -32,13 +32,13 @@ The Weather Station depends on a few libraries in order to run. Some of the libr
 ### SparkFunBME280
 The SparkFunBME280 library is part of the Arduino libraries included with the IDE so it can downloaded it via the Library Manager.
 
-1. Go to *Sketch->Include Library->Manage Libraries* and search for *SparkFun BME280*. The *SparkFun BME280 by Marshall Taylor* should come up. Install the latest version.
+1. Go to **Sketch->Include Library->Manage Libraries** and search for *SparkFun BME280*. The *SparkFun BME280 by Marshall Taylor* should come up. Install the latest version.
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/nodemcu/arduino_sparkfun_lib_install.png]]
 
 ### ThingSpeak
 he ThingSpeak library is part of the Arduino libraries included with the IDE so it can downloaded it via the Library Manager.
 
-1. Go to *Sketch->Include Library->Manage Libraries* and search for *ThingSpeak*. The *ThingSpeak by Mathworks* should come up. Install the latest version.
+1. Go to **Sketch->Include Library->Manage Libraries** and search for *ThingSpeak*. The *ThingSpeak by Mathworks* should come up. Install the latest version.
 [[https://github.com/borq79/cs.edu/blob/master/wiki/images/nodemcu/arduino_thingspeak_lib_install.png]]
 
 ### SimpleTimer
