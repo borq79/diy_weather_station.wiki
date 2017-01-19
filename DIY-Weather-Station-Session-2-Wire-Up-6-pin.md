@@ -5,7 +5,7 @@ This shows you how to wire up the weather station on a Breadboard so that you ca
 
 ## Wire Up
 ### Diagram of 6-pin BME280 and power from the USB Cable
-[[https://github.com/borq79/diy_weather_station/tree/master/materials/images/weatherwireup_6pinbme_nobattery.png]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherwireup_6pinbme_nobattery.png]]
 
 ### Steps
 1. Place the NodeMCU with the Vin pin placed in Breadboard slot I:1. That should place the 3V3 in B:1 and A0 at I:15
