@@ -2,7 +2,7 @@
 In this session we will focus on the basics of soldering, getting to know the various components, and solder the BME280 header to the BME280 board.
 
 ## Materials
-* [[Session One PowerPoint Presentation|https://github.com/borq79/cs.edu/blob/master/projects/nodemcu/diy_weather/materials/PresentationSessionOne.pptx]]
+* [[Session One PowerPoint Presentation|https://github.com/borq79/diy_weather_station/blob/master/materials/PresentationSessionOne.pptx]]
 
 ## Parts List
 * [[Altoids Tin|https://www.amazon.com/Altoids-Mints-Peppermint-1-76-Ounce/dp/B00IDQXK1E/ref=sr_1_6_s_it?ie=UTF8&qid=1483845915&sr=1-6&keywords=altoids]]

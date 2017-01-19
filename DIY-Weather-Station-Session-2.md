@@ -9,7 +9,7 @@ In this session we will focus on :
 * Hooking the Weather Station up to Blynk.cc
 
 ## Materials
-* [[Session Two PowerPoint Presentation|https://github.com/borq79/cs.edu/blob/master/projects/nodemcu/diy_weather/materials/PresentationSessionTwo.pptx]]
+* [[Session Two PowerPoint Presentation|https://github.com/borq79/diy_weather_station/blob/master/materials/PresentationSessionTwo.pptx]]
 
 ## Parts List ([[See Session 1 for Order Info - Introduction|DIY-Weather-Station-Session-1]])
 * 1 Photo Resistor
