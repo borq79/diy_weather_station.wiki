@@ -26,7 +26,8 @@ The table below shows the lengths of each wire in the digram. The color/letter c
 [[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherwirelengths.png]]
 
 ### Top of PCB View
-[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/topofpcbwiredup.png]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/topofpcbwiredup.jpg]]
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/topofpcbwiredupwithnodemcu.jpg]]
 
 ## Steps
 1. Ensure standoffs fit into PCB holes and drill out the holes if they do not
