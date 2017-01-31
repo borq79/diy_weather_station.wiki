@@ -6,6 +6,7 @@ In this session we will focus on the basics of soldering, getting to know the va
 
 ## Parts List
 * [[Altoids Tin|https://www.amazon.com/Altoids-Mints-Peppermint-1-76-Ounce/dp/B00IDQXK1E/ref=sr_1_6_s_it?ie=UTF8&qid=1483845915&sr=1-6&keywords=altoids]]
+
 * [[1 Photo Resistor|https://www.amazon.com/goeasybuy-Sensitive-Resistor-Photoresistor-Optoresistor/dp/B01CGCNO34/ref=sr_1_2?ie=UTF8&qid=1478964210&sr=8-2&keywords=photo+resistors]]
 
 * [[1 51k Resistor|https://www.amazon.com/E-Projects-100EP51451K0-51k-Resistors-Pack/dp/B0185FHLH6/ref=sr_1_1?ie=UTF8&qid=1478964319&sr=8-1&keywords=51k+resistor]]
@@ -25,6 +26,8 @@ In this session we will focus on the basics of soldering, getting to know the va
 * [[1 NodeMCU |https://www.amazon.com/gp/product/B010O1G1ES/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1]]
 
 * [[1 1x40 Pin 2.54mm Pitch Straight Single Row PCB Female Header|https://www.amazon.com/gp/product/B00899WQ6U/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
+
+* [[1 6x6x5mm TACT Switch Push Button|https://www.amazon.com/gp/product/B00R17XUFC/ref=oh_aui_search_detailpage?ie=UTF8&psc=1]]
 
 
 ## Homework
