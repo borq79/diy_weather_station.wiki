@@ -26,7 +26,16 @@ The table below shows the lengths of each wire in the digram. The color/letter c
 [[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/weatherwirelengths.png]]
 
 ### Top of PCB View
+### Header Placement
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/headerplacement.jpg]]
+
+### Secure Header
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/headersecure.jpg]]
+
+### Wired Up without NodeMCU in Place
 [[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/topofpcbwiredup.jpg]]
+
+### Wired Up with NodeMCU in Place
 [[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/topofpcbwiredupwithnodemcu.jpg]]
 
 ## Steps
