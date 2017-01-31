@@ -38,11 +38,10 @@ The DIY Weather Station is a standard introductory project, but it provides a go
     *	Configure NodeMCU modules
     *	Thingspeak accounts
     * Blynk.cc account / setup
-*	Session 3 – February 2nd
+*	[[Sessions 3 and 4|DIY-Weather-Station-Session-3]]]] – February 2nd and February 16th
     *	How to solder review
     * Solder headers
     * Wire up PCB
-*	Session 4 – February 16th
     *	PCB Soldering
 *	Session 5 – March 2nd
    *	Final assembly and test

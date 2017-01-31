@@ -11,8 +11,7 @@ The DIY Weather Station is a standard introductory project, but it provides a go
     * [[Session 2 - Test the Weather Station|DIY-Weather-Station-Session-2]]
         * [[Session 2 Homework - Setting up a Blynk Account|Setting-up-Blynk-Account]]
         *NOTE*: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a sample application for each one.
-    * [[Session 3 - Wiring Up the Weather Station|DIY-Weather-Station-Session-3]]
-    * [[Session 4 - Soldering the Weather Station|DIY-Weather-Station-Session-4]]
+    * [[Sessions 3 and 4 - Wiring Up the Weather Station|DIY-Weather-Station-Session-3]]
     * [[Session 5 - Final Assembly and Review|DIY-Weather-Station-Session-5]]
 * Monitoring Sensor Data
     * [[Setting up a Thingspeak Account|Setting-up-Thinkgspeak-Account]]
