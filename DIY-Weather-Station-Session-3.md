@@ -48,7 +48,7 @@ The table below shows the lengths of each wire in the digram. The color/letter c
 1. Place the other 15 pin header from N:23 to N:09
 1. Bend two of the pins on the other side of PCB slightly so that the header is loosely held without needing to hold it
 1. Flip the PCB over and solder the four corners of the headers so the header is held in place
-1. Place the 8 pin segment from F:01 to N:01
+1. Place the 8 pin segment from F:01 to M:01
 1. Bend two of the pins on the other side of PCB slightly so that the header is loosely held without needing to hold it
 1. Flip the PCB over and solder the two ends
 1. Double check the PCB layout and make sure the NodeMCU fits into the headers correctly
