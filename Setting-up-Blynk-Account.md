@@ -20,7 +20,7 @@ This page shows you how to setup the [[Blynk|http://docs.blynk.cc/]] account for
   1. Set the input to 'Virutal' pin 1
   1. Set the range from 0 to 100
   1. Select the color of your choice
-  1. Set the Reading Frequency to '1 sec'
+  1. Set the Reading Rate to 'PUSH'
 [[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/blynk_temp_gauge.png]]
 1. Perform the above three more times
   * Humidity, Virtual pin 2

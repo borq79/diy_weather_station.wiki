@@ -63,28 +63,30 @@ The Blynk library is not included with the Arduino IDE so it has to be downloade
 1. Open projects/nodemcu/diy_weather/source/weather/weather.ino
 1. Verify the sketch by clicking on the check icon in the upper left of the Arduino IDE
 
-### Create and upload the weather.ini file
-1. Create a folder named 'data' in the projects/nodemcu/diy_weather/source/weather/ directory
-1. Create a file called weather.ini in the newly created projects/nodemcu/diy_weather/source/weather/data directory
-1. Open the weather.ini file in an editor and add the following lines, setting the respective values. Leave the Wifi password blank if there isn't one (e.g. open wifi)
-```ini
-ownername:YourName
-apname:WeatherStationAP
-appassword:carylibrarypassword
-ssid:SSID_FOR_YOUR_WIFI
-wifipassword:YOUR_WIFI_PASSWORD
-thingspeakapikey:YOUR_THINGSPEAK_API_KEY
-thingspeakchannelid:YOUR_THINGSPEAK_CHANNEL_ID
-blynkapikey:YOUR_BLYNK_API_KEY
-debuglevel:INFO
+### Create and upload the weather.json file
+1. Go to the folder named 'data' in the projects/nodemcu/diy_weather/source/weather/ directory
+1. Create a file called weather.json in the newly created projects/nodemcu/diy_weather/source/weather/data directory
+1. Open the weather.json file in an editor and add the following lines, setting the respective values. Leave the Wifi password blank if there isn't one (e.g. open wifi)
+```json
+{
+	"o": "YourName",
+	"an": "WeatherStationAP",
+	"apwd": "carylibrarypassword",
+	"ssid": "SSID_FOR_YOUR_WIFI",
+	"pwd": "YOUR_WIFI_PASSWORD",
+	"tk": "YOUR_THINGSPEAK_API_KEY",
+	"tc": "YOUR_THINGSPEAK_CHANNEL_ID",
+	"bk": "YOUR_BLYNK_API_KEY",
+	"dl": "INFO"
+}
 ```
 1. Go to **Tools->ESP8266 Sketch Data Upload**
-The file should be written to the NodeMCU in /weather.ini
+The file should be written to the NodeMCU in /weather.json
 
 ### Upload the build
-1. After you upload the weather.ini file, click on the left-facing arrow in the upper left of the Arduino IDE (to the right of the verify check box icon). Make sure it is plugged in via the USB port and the correct port in **Tools->Port** is selected
+1. After you upload the weather.json file, click on the left-facing arrow in the upper left of the Arduino IDE (to the right of the verify check box icon). Make sure it is plugged in via the USB port and the correct port in **Tools->Port** is selected
 1. Go to **Tools->Serial Monitor** and verify that the sensors are being read correctly.
 
 ## Homework
 *NOTE*: For those with multiple children in the course, you don't need to setup multiple accounts. You can simply just create a sample application for each one.
-* [[Session 2 Homework - Setting up a Blynk Account|https://github.com/borq79/cs.edu/wiki/Setting-up-Thinkgspeak-Account]]
+* [[Session 2 Homework - Setting up a Blynk Account|Setting-up-Blynk-Account]]
