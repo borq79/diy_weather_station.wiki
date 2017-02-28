@@ -36,6 +36,7 @@ In this session we will focus on :
 
 ## Preparing the board for your home Wifi
 You can either update the /weather.json file directly and flash it (see here), or you can use the internal web server of the Weather Station. The following is how to configure it using the internal web server.
+
 1. Press the button on the PCB and hold it
 1. Power on the board by plugging in the power - if it is already on, press the RST button on the NodeMCU
 1. Wait about 5 seconds and the NodeMCU blue LED should come on
