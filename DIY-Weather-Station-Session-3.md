@@ -87,3 +87,11 @@ The table below shows the lengths of each wire in the digram. The color/letter c
 1. Insert the 8 PCB standoffs
 1. Insert the NodeMCU so that the Vin and 3v3 (side with the USB connector) is facing away from the 8 pin header
 1. Insert the BME280 so that the Vcc/Vin so that is aligned with the red wire on the lower PCB header
+
+## Quality Checking
+First, visually inspect the solder joints for shorts across pins, excess that might cause a short, and that everything appears connected.
+If you have a Multimeter ...
+1. Set it to the Ohm reading, and enable the audio tone for when there is a short.
+1. Go over each pair of adjacent pins and make sure there are no shorts, or audio tones from the Multimeter
+1. Make sure that the pins connected by the black, red, blue, and yellow wires are shorted/connected and do emit an audio tone
+1. Put a probe in the E:@2 and E:18 pins and ensure there is no short/audio. Press the button and ensure an audio tone is emitted to indicate is correctly wired
