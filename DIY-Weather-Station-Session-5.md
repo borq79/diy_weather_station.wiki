@@ -17,7 +17,7 @@ In this session we will focus on :
 
 ## Construction
 1. Remove the lid from the altoids tin by carefully bending back the tabs that hold it to the tin body
-1. Choose one of the shorter sides and measure over Xmm and up Ymm from the bottom
+1. Choose one of the shorter sides and measure over 30mm and up 5mm from the bottom
 1. Mark the intersection
 1. Take the drill bit and place it firmly against the mark and press enough to slightly dent the tin
 1. Place a small piece of wood in the tin tight against one of the short walls on the tin
