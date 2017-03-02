@@ -34,6 +34,9 @@ In this session we will focus on :
 1. Place the BME280 in the correct pins, Vin, GND, SCL, and SDA - if you have a 6 pin, follow the markings on the board to make sure you orient it correctly
 1. Place the NodeMCU board in so that the A0 pin goes in the pin N:09 (one end of the green wire)
 
+The final product should something like this:
+[[https://github.com/borq79/diy_weather_station/raw/master/wiki/images/finished.jpg]]
+
 ## Preparing the board for your home Wifi
 You can either update the /weather.json file directly and flash it (see here), or you can use the internal web server of the Weather Station. The following is how to configure it using the internal web server.
 
